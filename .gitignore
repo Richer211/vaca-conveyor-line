@@ -1,0 +1,16 @@
+.DS_Store
+Project/Library/
+Project/Logs/
+Project/Temp/
+Project/Obj/
+Project/Build/
+Project/Builds/
+Project/UserSettings/
+Project/MemoryCaptures/
+Project/*.csproj
+Project/*.sln
+Project/.vs/
+Project/Saves/
+Brief/
+Deliverables/Zipped_Release/VACA_Conveyor_Line_Windows/
+Deliverables/Zipped_Release/Conveyor_Line_Windows/
